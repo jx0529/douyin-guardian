@@ -1,5 +1,8 @@
 {
-  "tag": "v1.13",
-  "url": "https://aka.doubaocdn.com/s/3XX4Bj5Sa3",
-  "notes": "v1.13 · 新增微信通知采集（可在设置里关）· 主界面顶部在抖音/微信/全部 之间切换，两边档案分开显示 · 聊天窗口内可只删某一个人的记录 · 设置页可按人勾选批量清理 · 启动自动检查更新"
+  "tag": "v1.14",
+  "url": "https://aka.doubaocdn.com/s/7E9Nbr5KL2",
+  "cdn": "https://aka.doubaocdn.com/s/7E9Nbr5KL2",
+  "gh": "https://github.com/jx0529/douyin-guardian/releases/download/v1.14/DouyinGuardian.apk",
+  "sha256": "c0fac98d48fcb579ee342b11a4138edf4387efa8f066ba222cd764b117ffdd0d",
+  "notes": "v1.14 · 下载改走国内高速 CDN（秒下），CDN 失败自动回落 GitHub · 新增 SHA-256 校验，防半包错包 · 微信档案、按人清理、启动自更新均已包含"
 }
