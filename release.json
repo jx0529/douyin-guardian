@@ -4,5 +4,5 @@
   "cdn": "https://aka.doubaocdn.com/s/bhVxbxm3Re",
   "gh": "https://github.com/jx0529/douyin-guardian/releases/download/v1.16/DouyinGuardian.apk",
   "sha256": "d9909a2ca8a8332c259478b91bb8d3d7211d43fc2bd33740cd0256ac9b7c4b6e",
-  "notes": "v1.16 · 微信监听可以自主开关：主界面一键切换，监听软件管理页也能勾选/取消 · 关掉后不再记录新的微信消息，历史档案保留 · 高速 CDN 下载"
+  "notes": "v1.16 · 微信监听可在主界面一键开关（不必进设置）· 监听软件管理页里微信也独立成行，勾选即控制开关 · 抖音/微信/其他 条数分库统计 · 高速 CDN 下载 + SHA 校验"
 }
