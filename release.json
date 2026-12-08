@@ -1,8 +1,8 @@
 {
-  "tag": "v1.14",
-  "url": "https://aka.doubaocdn.com/s/7E9Nbr5KL2",
-  "cdn": "https://aka.doubaocdn.com/s/7E9Nbr5KL2",
-  "gh": "https://github.com/jx0529/douyin-guardian/releases/download/v1.14/DouyinGuardian.apk",
-  "sha256": "c0fac98d48fcb579ee342b11a4138edf4387efa8f066ba222cd764b117ffdd0d",
-  "notes": "v1.14 · 下载改走国内高速 CDN（秒下），CDN 失败自动回落 GitHub · 新增 SHA-256 校验，防半包错包 · 微信档案、按人清理、启动自更新均已包含"
+  "tag": "v1.15",
+  "url": "https://aka.doubaocdn.com/s/lnUIajAvI8",
+  "cdn": "https://aka.doubaocdn.com/s/lnUIajAvI8",
+  "gh": "https://github.com/jx0529/douyin-guardian/releases/download/v1.15/DouyinGuardian.apk",
+  "sha256": "610266af77926ee7c52003a44f7432fb1abf8b39057611725b886e9bae909367",
+  "notes": "v1.15 · 新增「其他」分类，可多选监听任意应用 · 监听软件管理页显示每个应用的通知开关，关的可一键跳去开启 · 抖音/微信/其他 条数分开统计 · 下载走高速 CDN + SHA 校验"
 }
