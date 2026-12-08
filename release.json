@@ -1,5 +1,5 @@
 {
-  "tag": "v1.9",
-  "url": "https://aka.doubaocdn.com/s/Dc0rcPe5A7",
-  "notes": "v1.9 · 启动自动检查更新（GitHub Releases）· 过滤「你有一条新消息」等无内容通知 · 可用的人归纳改为竖向列表 · 一键清理历史占位记录"
+  "tag": "v1.10",
+  "url": "https://aka.doubaocdn.com/s/QEJALRHrZj",
+  "notes": "v1.10 · 关注名单改为昵称模糊匹配（备注写全、写一半、只写中间几字都能认出来）· 过滤你有一条新消息等无正文通知 · 按人归约为竖向列表 · 设置页一键清理历史占位记录 · 启动自动检查更新"
 }
