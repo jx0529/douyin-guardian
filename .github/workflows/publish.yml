@@ -1,0 +1,44 @@
+name: publish-apk
+
+on:
+  push:
+    paths:
+      - release.json
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: 读取版本信息
+        id: meta
+        run: |
+          python3 -c "
+          import json, os
+          d = json.load(open('release.json'))
+          g = open(os.environ['GITHUB_OUTPUT'], 'a')
+          g.write('tag=%s\n' % d['tag'])
+          g.write('url=%s\n' % d['url'])
+          g.write('notes=%s\n' % d.get('notes', '').replace(chr(10), ' · '))
+          "
+
+      - name: 下载安装包
+        run: |
+          curl -L --retry 3 --retry-delay 2 -o DouyinGuardian.apk "${{ steps.meta.outputs.url }}"
+          ls -l DouyinGuardian.apk
+          unzip -t DouyinGuardian.apk > /dev/null
+          test $(stat -c%s DouyinGuardian.apk) -gt 50000
+
+      - name: 发布 Release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh release create "${{ steps.meta.outputs.tag }}" DouyinGuardian.apk \
+            --title "${{ steps.meta.outputs.tag }}" \
+            --notes "${{ steps.meta.outputs.notes }}" \
+            --target main
