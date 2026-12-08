@@ -1,8 +1,8 @@
 {
-  "tag": "v1.15",
-  "url": "https://aka.doubaocdn.com/s/lnUIajAvI8",
-  "cdn": "https://aka.doubaocdn.com/s/lnUIajAvI8",
-  "gh": "https://github.com/jx0529/douyin-guardian/releases/download/v1.15/DouyinGuardian.apk",
-  "sha256": "610266af77926ee7c52003a44f7432fb1abf8b39057611725b886e9bae909367",
-  "notes": "v1.15 · 新增「其他」分类，可多选监听任意应用 · 监听软件管理页显示每个应用的通知开关，关的可一键跳去开启 · 抖音/微信/其他 条数分开统计 · 下载走高速 CDN + SHA 校验"
+  "tag": "v1.16",
+  "url": "https://aka.doubaocdn.com/s/bhVxbxm3Re",
+  "cdn": "https://aka.doubaocdn.com/s/bhVxbxm3Re",
+  "gh": "https://github.com/jx0529/douyin-guardian/releases/download/v1.16/DouyinGuardian.apk",
+  "sha256": "d9909a2ca8a8332c259478b91bb8d3d7211d43fc2bd33740cd0256ac9b7c4b6e",
+  "notes": "v1.16 · 微信监听可以自主开关：主界面一键切换，监听软件管理页也能勾选/取消 · 关掉后不再记录新的微信消息，历史档案保留 · 高速 CDN 下载"
 }
